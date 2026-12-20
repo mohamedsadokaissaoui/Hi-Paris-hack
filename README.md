@@ -290,7 +290,7 @@ parts  = P.ingredients(df)      # every ingredient, z-scored, for inspection
 - L. I.-K. Lin. **A Concordance Correlation Coefficient to Evaluate Reproducibility.** *Biometrics*, 1989.
 - J. A. Russell. **A Circumplex Model of Affect.** *Journal of Personality and Social Psychology*, 1980 (the valence–arousal map in the figure).
 
-**License.** HI!CKATHON 2026 - Hi! PARIS - group 1. The present code is developed during a contest called « HI!CKATHON » organized at the request of HEC Paris and Institut Polytechnique de Paris, in the context of the Hi ! PARIS Center. Licensed under the **GNU Lesser General Public License v3 (LGPL-3.0)**: see [`LICENSE`](LICENSE) and [`COPYING`](COPYING).
+**License.** HI!CKATHON 2026 - Hi! PARIS - group 1. The present code is developed during a contest called « HI!CKATHON » organized at the request of HEC Paris and Institut Polytechnique de Paris, in the context of the Hi ! PARIS Center. Licensed under the **GNU Lesser General Public License v3 (LGPL-3.0)**: see [`LICENSE`](LICENSE) and [`COPYING`](COPYING)
 
 The NRC VAD lexicon is **not** included. It is free for research and educational use, and you have to download it yourself.
 
