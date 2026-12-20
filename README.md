@@ -292,6 +292,6 @@ parts  = P.ingredients(df)      # every ingredient, z-scored, for inspection
 
 **License.** HI!CKATHON 2026 - Hi! PARIS - group 1. The present code is developed during a contest called « HI!CKATHON » organized at the request of HEC Paris and Institut Polytechnique de Paris, in the context of the Hi ! PARIS Center. Licensed under the **GNU Lesser General Public License v3 (LGPL-3.0)**: see [`LICENSE`](LICENSE) and [`COPYING`](COPYING)
 
-The NRC VAD lexicon is **not** included. It is free for research and educational use, and you have to download it yourself.
+The NRC VAD lexicon is **not** included. It is free for research and educational use, and you have to download it yourself
 
 <div align="center"><sub>Hi!ckathon 2026 · Group 1 · Mohamed Sadok Aissaoui and team</sub></div>
